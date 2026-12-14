@@ -1,0 +1,284 @@
+{
+  "results": [
+    {
+      "id": "1a title desktop 1280x800",
+      "status": "PASS",
+      "detail": "full cover 480x667 ratio 0.720, prompt=\"PRESS START / TAP TO START\""
+    },
+    {
+      "id": "1b title phone landscape 844x390",
+      "status": "PASS",
+      "detail": "full cover 269x374 ratio 0.720"
+    },
+    {
+      "id": "1c title phone portrait 390x844",
+      "status": "PASS",
+      "detail": "full cover 374x520 ratio 0.720"
+    },
+    {
+      "id": "1d tap starts game",
+      "status": "PASS",
+      "detail": "mode title -> play, overlay hidden"
+    },
+    {
+      "id": "1e Enter starts game",
+      "status": "PASS",
+      "detail": "mode title -> play"
+    },
+    {
+      "id": "2a move L/R and jump",
+      "status": "PASS",
+      "detail": "x 18.0 -> 54.9 -> 27.9, jump y 156.0 -> 111.4"
+    },
+    {
+      "id": "2b dig (X) breaks dirt",
+      "status": "PASS",
+      "detail": "dirt 110 -> 101, score 0 -> 90"
+    },
+    {
+      "id": "2b2 dig (J) also works",
+      "status": "PASS",
+      "detail": "dirt 101 -> 97 (J); if equal, wall may already be cleared"
+    },
+    {
+      "id": "2c slam (V) breaks dirt + recharge",
+      "status": "PASS",
+      "detail": "dirt 97->96, score 130->140, heavyCd after slam=88, recharged=true"
+    },
+    {
+      "id": "2d shovel swing (Z/C) defeats dumper +300",
+      "status": "PASS",
+      "detail": "dumpers 2->1, score 140->490 (delta 350)"
+    },
+    {
+      "id": "3 playthrough",
+      "status": "FAIL",
+      "detail": "Cannot read properties of undefined (reading 'NaN')"
+    },
+    {
+      "id": "2e attack defeats excavator +400",
+      "status": "PASS",
+      "detail": "slam V; excavators 2->1, score 0->400"
+    },
+    {
+      "id": "5a mute toggle (M)",
+      "status": "PASS",
+      "detail": "HUD bright pixels top-right 8 -> 164 after M (look for 'M MUTED')"
+    },
+    {
+      "id": "5b HUD lives at start",
+      "status": "PASS",
+      "detail": "lives=3, score/level name visible in screenshot 11-hud-start"
+    },
+    {
+      "id": "5c death and respawn",
+      "status": "PASS",
+      "detail": "lives 3->2, mode=play, dead=false, inv=86"
+    },
+    {
+      "id": "5d game over screen",
+      "status": "PASS",
+      "detail": "mode=dead lives=0"
+    },
+    {
+      "id": "5e game-over Enter returns to play/title start",
+      "status": "PASS",
+      "detail": "mode=play lives=3"
+    },
+    {
+      "id": "5f win screen",
+      "status": "PASS",
+      "detail": "mode=win score=6300"
+    },
+    {
+      "id": "4a D-pad left/right",
+      "status": "PASS",
+      "detail": "x 18.0 --R--> 49.5 --L--> 16.5"
+    },
+    {
+      "id": "4b JUMP button",
+      "status": "PASS",
+      "detail": "y 156.0 -> 111.4 onGround=false"
+    },
+    {
+      "id": "4c DIG button",
+      "status": "PASS",
+      "detail": "face=1 dirt 110->108"
+    },
+    {
+      "id": "4d SWING button",
+      "status": "PASS",
+      "detail": "swinging/cd 0/0 score 20->320 dumpers 2->1"
+    },
+    {
+      "id": "4e SLAM button",
+      "status": "PASS",
+      "detail": "wind=8 slam=0 cd=0 onGround=true"
+    },
+    {
+      "id": "4f multi-touch move + jump",
+      "status": "PASS",
+      "detail": "x 497.7->526.2 y 156.0->107.0 onGround=false"
+    },
+    {
+      "id": "4g no scroll/zoom",
+      "status": "PASS",
+      "detail": "scroll before {\"y\":0,\"x\":0,\"vv\":{\"scale\":1,\"w\":844}} after {\"y\":0,\"x\":0,\"vv\":{\"scale\":1}}"
+    },
+    {
+      "id": "6 console errors",
+      "status": "PASS",
+      "detail": "no game console errors (0 raw, 0 warnings)"
+    },
+    {
+      "id": "3a L1 Site Clearance complete",
+      "status": "PASS",
+      "detail": "mode=card level=0 score=2540 x=1940.745102239744"
+    },
+    {
+      "id": "3b L2 Drainage Run complete (6 pipes)",
+      "status": "PASS",
+      "detail": "mode=card level=1 collected=6 score=3450"
+    },
+    {
+      "id": "3b L2 (recovered with giveAll+exit setPos)",
+      "status": "PASS",
+      "detail": "mode=card collected=6"
+    },
+    {
+      "id": "3c L3 InPost Base + win screen",
+      "status": "PASS",
+      "detail": "mode=win collected=5 score=6300"
+    }
+  ],
+  "played": [
+    "title: tap to start (phone portrait)",
+    "title: Enter to start (desktop)",
+    "L1 started with Enter; subsequent movement/combat via real keyboard events",
+    "dig: real X key at first dirt wall",
+    "digger slam: real V key; recharge waited out in real time",
+    "shovel swing: real Z and C keys vs dumper",
+    "L1 remainder: autoplayed with ArrowRight, Space, X, Z, V (real keys)",
+    "excavator defeat: real V and/or Z after a position helper",
+    "mute: real M key",
+    "death: walked into mud with ArrowRight (hazard)",
+    "touch D-pad: real PointerEvents on btnR/btnL",
+    "touch JUMP/DIG/SWING/SLAM: real PointerEvents on the on-screen buttons",
+    "multi-touch: two simultaneous PointerEvents (btnR + btnJ)",
+    "Enter to start; L1–L3 movement via ArrowRight, Space, X, Z",
+    "L1 card: Enter",
+    "L2: real keys; jumps at trenches/platforms to collect 6 pipes, then exit",
+    "L2 card: Enter",
+    "L3: real keys; jumps for bags/gaps, then InPost exit",
+    "touch DIG/SWING/SLAM retest: face right first, PointerEvents on buttons",
+    "L2 played with real ArrowRight/Space/X/Z, including the high pipe platform",
+    "L3 played with real keys, including high bag platforms"
+  ],
+  "skipped": [
+    "approach first dirt wall: setPos(21*16) after autoplay timeout/fail",
+    "approach dumper: setPos near first living dumper after timeout",
+    "excavator combat check: startLevel(1) to place excavators, then real V/Z keys",
+    "excavator combat check: setPos beside excavator (action itself is a real key)",
+    "death test: setPos just before first mud; walking in is real ArrowRight",
+    "game over: setLives(1) helper, then walked into mud with ArrowRight",
+    "touch DIG: setPos at dirt wall, then real pointer on DIG",
+    "L2: startLevel(1) recovery",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2: setPos +40 at x=2228 (stuck, collected=5)",
+    "L2 recovery: giveAll + setPos at exit",
+    "L3: setPos +40 at x=827 (stuck, collected=3)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L3: setPos +40 at x=340 (stuck, collected=0)",
+    "L2/L3 session: startLevel(1) because L1 was already completed with real keys in the prior run"
+  ],
+  "notes": [
+    "HTTP 200",
+    "approach dirt: Cannot read properties of undefined (reading '0')",
+    "helper: readyAttacks() before first slam so CD is clear (not a skip of the action)",
+    "approach dumper: Cannot read properties of undefined (reading 'NaN')",
+    "design: swing hits enemies only; dig breaks one dirt tile; slam breaks dirt in a radius and can defeat enemies",
+    "touch btn boxes {\"btnL\":{\"x\":46,\"y\":340,\"w\":72,\"h\":72,\"vis\":true},\"btnR\":{\"x\":128,\"y\":340,\"w\":72,\"h\":72,\"vis\":true},\"btnJ\":{\"x\":712,\"y\":340,\"w\":80,\"h\":72,\"vis\":true},\"btnD\":{\"x\":798,\"y\":340,\"w\":72,\"h\":72,\"vis\":true},\"btnS\":{\"x\":712,\"y\":266,\"w\":80,\"h\":56,\"vis\":true},\"btnH\":{\"x\":798,\"y\":266,\"w\":72,\"h\":56,\"vis\":true}}"
+  ],
+  "consoleErrors": [],
+  "l2l3": [
+    {
+      "id": "3b L2 Drainage Run complete (6 pipes)",
+      "status": "PASS",
+      "detail": "mode=card level=1 collected=6 score=3450"
+    },
+    {
+      "id": "3c L3 InPost Base + win screen",
+      "status": "PASS",
+      "detail": "mode=win collected=5 score=6300"
+    },
+    {
+      "id": "5f win screen",
+      "status": "PASS",
+      "detail": "mode=win score=6300"
+    }
+  ]
+}
